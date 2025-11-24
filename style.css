@@ -1,0 +1,25 @@
+/* style.css - simple reset and canvas full screen */
+html,body {
+  height:100%;
+  margin:0;
+  background: radial-gradient(circle at 10% 10%, #0b1020, #02030a 60%);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #fff;
+}
+#canvas {
+  display:block;
+  width:100vw;
+  height:100vh;
+}
+/* small helper for debugging overlay, hidden by default */
+.debug-overlay {
+  position: fixed;
+  left: 10px;
+  top: 10px;
+  z-index: 9999;
+  background: rgba(0,0,0,0.4);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #fff;
+}
